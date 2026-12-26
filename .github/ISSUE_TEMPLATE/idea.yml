@@ -1,0 +1,11 @@
+name: Suggest a feature
+description: Tell us what you need FreeBIM to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: task
+    attributes: {label: What task are you trying to finish?}
+    validations: {required: true}
+  - type: textarea
+    id: now
+    attributes: {label: How do you do it today?}

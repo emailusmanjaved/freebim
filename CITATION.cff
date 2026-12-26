@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use FreeBIM in your work, please cite it."
+type: software
+title: "FreeBIM"
+abstract: "Desktop BIM software with a free tier: modelling, drawings and structural checks to Australian Standards."
+authors:
+  - name: "TensorNode"
+url: "https://tensornodehq.com/freebim/"
+keywords: [BIM, IFC, structural engineering, AS 4100, AS 3600, AS 3700]
